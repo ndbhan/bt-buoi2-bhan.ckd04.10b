@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 4</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header {
+            width: 100%;
+            height: 65px;
+            background-color: #e31837;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 35px;
+            color: white;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 20px;
+            font-weight: bold;
+            width: 25%;
+        }
+
+        .logo svg {
+            width: 25px;
+            height: 25px;
+            stroke: #333;
+            fill: none;
+            stroke-width: 1.8;
+        }
+
+        .tieude {
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            width: 50%;
+        }
+
+        .timkiem {
+            width: 25%;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .timkiem input {
+            width: 160px;
+            height: 30px;
+            border: none;
+            border-radius: 20px;
+            padding: 0 15px;
+            outline: none;
+            font-size: 12px;
+        }
+
+        nav {
+            width: 100%;
+            background-color: #eeeeee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 40px;
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+            font-size: 13px;
+            padding: 12px 13px;
+            white-space: nowrap;
+        }
+        nav a:visited {
+            color: green;
+        }
+        nav a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+        @media (max-width: 768px) {
+            header {
+                padding: 0 12px;
+            }
+
+            .logo {
+                font-size: 15px;
+            }
+
+            .tieude {
+                font-size: 14px;
+            }
+
+            .timkiem input {
+                width: 110px;
+            }
+
+            nav {
+                justify-content: flex-start;
+                overflow-x: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+
+            <svg viewBox="0 0 24 24">
+                <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/>
+                <path d="M10 21h4"/>
+                <path d="M19 3l2-1"/>
+                <path d="M5 3L3 2"/>
+            </svg>
+<span>didongviet.vn</span>
+
+        </div>
+        <div class="tieude">
+            Công Nghệ 24/7
+        </div>
+        <div class="timkiem">
+            <input type="text" placeholder="Nhập từ khóa cần tìm">
+        </div>
+
+    </header>
+    <nav>
+        <a href="#">Dchannel</a>
+        <a href="#">Công Nghệ</a>
+        <a href="#">Đánh Giá</a>
+        <a href="#">Trên Tay</a>
+        <a href="#">Thủ Thuật</a>
+        <a href="#">Tư Vấn</a>
+        <a href="#">Game App</a>
+        <a href="#">Kiến Thức</a>
+        <a href="#">Khuyến Mãi</a>
+        <a href="#">Về Didongviet</a>
+        <a href="#">Mua Sản Phẩm</a>
+    </nav>
+
+</body>
+</html>
